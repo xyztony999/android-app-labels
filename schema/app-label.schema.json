@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "app-label.schema.json",
+  "title": "android-app-labels entry",
+  "description": "一个 Android 应用的包名 → 本地化启动器显示名条目（一包一文件）。",
+  "type": "object",
+  "required": ["package", "names"],
+  "additionalProperties": false,
+  "properties": {
+    "package": {
+      "type": "string",
+      "description": "Android 包名（应用标识，非商标主体）",
+      "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$",
+      "maxLength": 200
+    },
+    "names": {
+      "type": "object",
+      "description": "启动器显示名，按 BCP-47 语言标签（设备本地化）；und = 语言未知",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^und$|^[a-z]{2,3}(-[A-Za-z]{2,4})?(-[A-Za-z0-9]{2,8})?$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "versions": {
+      "type": "array",
+      "description": "观察到该名字时的 versionCode（应用更新后改名可追溯）",
+      "items": { "type": "integer", "minimum": 1 },
+      "uniqueItems": true,
+      "maxItems": 50
+    },
+    "provenance": {
+      "type": "array",
+      "description": "来源信息（脱敏：仅工具名 / 设备型号 / 语言，禁止序列号、账号、时间戳）",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["tool"],
+        "additionalProperties": false,
+        "properties": {
+          "tool": { "type": "string", "maxLength": 60 },
+          "deviceModel": { "type": "string", "maxLength": 80 },
+          "locale": { "type": "string", "maxLength": 20 }
+        }
+      }
+    }
+  }
+}

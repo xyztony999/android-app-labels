@@ -1,0 +1,14 @@
+{
+  "package": "cn.wps.moffice_eng",
+  "names": {
+    "zh-CN": "WPS Office"
+  },
+  "versions": [],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}

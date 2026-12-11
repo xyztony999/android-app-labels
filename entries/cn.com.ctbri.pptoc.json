@@ -1,0 +1,16 @@
+{
+  "package": "cn.com.ctbri.pptoc",
+  "names": {
+    "zh-CN": "公交充值"
+  },
+  "versions": [
+    88
+  ],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}

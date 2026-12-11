@@ -1,0 +1,4 @@
+# 导出工具的临时产物
+*.tmp
+.DS_Store
+Thumbs.db

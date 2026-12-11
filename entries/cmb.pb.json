@@ -1,0 +1,16 @@
+{
+  "package": "cmb.pb",
+  "names": {
+    "zh-CN": "招商银行"
+  },
+  "versions": [
+    1450
+  ],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}

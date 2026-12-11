@@ -1,0 +1,16 @@
+{
+  "package": "cn.com.bmac.nfc",
+  "names": {
+    "zh-CN": "北京一卡通"
+  },
+  "versions": [
+    7440
+  ],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}

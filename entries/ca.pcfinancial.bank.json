@@ -1,0 +1,16 @@
+{
+  "package": "ca.pcfinancial.bank",
+  "names": {
+    "zh-CN": "PC Financial"
+  },
+  "versions": [
+    4509
+  ],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}

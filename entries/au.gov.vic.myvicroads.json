@@ -1,0 +1,16 @@
+{
+  "package": "au.gov.vic.myvicroads",
+  "names": {
+    "zh-CN": "myVicRoads"
+  },
+  "versions": [
+    529463
+  ],
+  "provenance": [
+    {
+      "tool": "adbdeck",
+      "deviceModel": "M2102J2SC",
+      "locale": "zh-CN"
+    }
+  ]
+}
